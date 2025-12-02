@@ -1,0 +1,14 @@
+body {
+    text-align: calc();
+    background-color: blueviolet;
+    font-family: Arial;
+}
+
+img {
+    width: 300px;
+    margin: 20px;
+    border-radius: 10px;
+    border: 3px solid #333;
+}
+.container{display:flex;flex-direction:column;align-items:center;}
+
